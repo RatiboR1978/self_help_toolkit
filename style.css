@@ -1,0 +1,1085 @@
+:root {
+    --aksp-blue: #0D74D0;
+    --aksp-blue-dark: #0B63B4;
+    --aksp-blue-soft: #E4F0FB;
+    --aksp-blue-softer: #EEF5FC;
+    --aksp-blue-line: #C9DEF3;
+    --aksp-blue-light: #2E8FE0;
+    --aksp-amber: #E8963C;
+    --aksp-cream: #FAF8F4;
+    --aksp-white: #ffffff;
+    --aksp-text: #1C1B19;
+    --aksp-muted: #4C463E;
+    --aksp-muted-soft: #6E655C;
+    --aksp-line: #E7E0D3;
+    --aksp-shadow: 0 22px 60px rgba(28, 27, 25, 0.10);
+    --aksp-font: "Montserrat", Arial, Helvetica, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--aksp-font);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+}
+
+.aksp-page {
+    width: 100%;
+    overflow: hidden;
+    background: var(--aksp-cream);
+    color: var(--aksp-text);
+    font-family: var(--aksp-font);
+}
+
+.aksp-wrap {
+    width: min(1160px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+.aksp-section {
+    position: relative;
+    padding: 82px 0;
+}
+
+.aksp-section-soft {
+    background: var(--aksp-blue-softer);
+}
+
+.aksp-section-cream {
+    background: var(--aksp-cream);
+}
+
+.aksp-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: var(--aksp-blue-soft);
+    color: var(--aksp-blue-dark);
+    font-size: 14px;
+    line-height: 1.1;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.aksp-badge::before {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--aksp-blue);
+    box-shadow: 0 0 0 6px rgba(13, 116, 208, 0.14);
+}
+
+.aksp-title {
+    margin: 18px 0 0;
+    font-size: clamp(26px, 3.2vw, 38px);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    font-weight: 800;
+    color: var(--aksp-blue);
+}
+
+.aksp-title span {
+    color: var(--aksp-text);
+}
+
+.aksp-lead {
+    margin: 18px 0 0;
+    max-width: 780px;
+    color: var(--aksp-muted);
+    font-size: clamp(17px, 1.7vw, 19px);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.aksp-lead-center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.aksp-head-center {
+    text-align: center;
+}
+
+.aksp-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 62px;
+    padding: 0 40px;
+    border-radius: 12px;
+    background: var(--aksp-blue);
+    color: #ffffff !important;
+    text-decoration: none !important;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.12;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+    border: 0;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aksp-btn span {
+    position: relative;
+    z-index: 2;
+}
+
+.aksp-btn:hover {
+    background: var(--aksp-blue-dark);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 12px 26px rgba(13, 116, 208, 0.32);
+}
+
+.aksp-btn-blue {
+    background: var(--aksp-blue);
+}
+
+.aksp-btn-blue:hover {
+    background: var(--aksp-blue-dark);
+}
+
+.aksp-btn-outline {
+    background: #ffffff;
+    color: var(--aksp-blue-dark) !important;
+    border: 1px solid var(--aksp-blue-line);
+    box-shadow: 0 6px 20px rgba(28, 27, 25, 0.08);
+}
+
+.aksp-btn-outline:hover {
+    background: var(--aksp-blue-soft);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(28, 27, 25, 0.08);
+}
+
+.aksp-btn-amber {
+    background: var(--aksp-amber);
+}
+
+.aksp-btn-amber:hover {
+    background: #d6852c;
+    box-shadow: 0 12px 26px rgba(232, 150, 60, 0.32);
+}
+
+/* header */
+
+.aksp-header {
+    display: flex;
+    align-items: center;
+    padding: 22px 0;
+}
+
+.aksp-brand img {
+    height: 52px;
+    width: auto;
+}
+
+.aksp-hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* hero */
+
+.aksp-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 0 0 78px;
+    background:
+        linear-gradient(to right,
+            rgba(250, 248, 244, 0.98) 0%,
+            rgba(250, 248, 244, 0.94) 32%,
+            rgba(250, 248, 244, 0.6) 54%,
+            rgba(250, 248, 244, 0.15) 74%,
+            rgba(250, 248, 244, 0) 88%),
+        var(--aksp-cream);
+}
+
+.aksp-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: url("images/exec-754e11f9-94eb-4256-b284-5cab74b9e002.png") no-repeat center right / cover;
+}
+
+.aksp-hero .aksp-wrap {
+    position: relative;
+    z-index: 2;
+}
+
+.aksp-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.aksp-hero h1 {
+    margin: 18px 0 0;
+    font-size: clamp(34px, 4.4vw, 56px);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    font-weight: 900;
+    color: var(--aksp-blue);
+}
+
+.aksp-hero h1 .aksp-hero-accent {
+    color: var(--aksp-amber);
+}
+
+.aksp-hero-sub {
+    margin: 20px 0 0;
+    max-width: 640px;
+    color: var(--aksp-muted);
+    font-size: clamp(17px, 1.8vw, 19px);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.aksp-hero-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.aksp-chip {
+    padding: 10px 15px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    color: var(--aksp-text);
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.aksp-hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.aksp-hero-note {
+    max-width: 270px;
+    color: var(--aksp-muted-soft);
+    font-size: 13.5px;
+    line-height: 1.42;
+}
+
+/* offer / timer card */
+
+.aksp-offer-card {
+    position: relative;
+    padding: 30px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    box-shadow: var(--aksp-shadow);
+}
+
+.aksp-offer-top {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.aksp-price-box {
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.aksp-price-old {
+    font-size: 22px;
+    line-height: 1;
+    color: var(--aksp-muted-soft);
+    text-decoration: line-through;
+    font-weight: 700;
+}
+
+.aksp-price-new {
+    font-size: clamp(40px, 5vw, 52px);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    font-weight: 900;
+    color: var(--aksp-amber);
+}
+
+.aksp-timer-card {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin-top: 22px;
+    padding: 18px;
+    border-radius: 16px;
+    background: var(--aksp-blue-light);
+    color: #ffffff;
+}
+
+.aksp-timer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.aksp-timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.aksp-time-box {
+    padding: 12px 8px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    text-align: center;
+}
+
+.aksp-time-box strong {
+    display: block;
+    font-size: 27px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.aksp-time-box small {
+    display: block;
+    margin-top: 5px;
+    font-size: 10px;
+    line-height: 1;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0.82;
+}
+
+.aksp-checks {
+    margin: 22px 0 26px;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 13px;
+}
+
+.aksp-checks li {
+    position: relative;
+    padding-left: 34px;
+    color: var(--aksp-muted);
+    font-size: 15.5px;
+    line-height: 1.42;
+}
+
+.aksp-checks li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: var(--aksp-blue);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* grids & cards */
+
+.aksp-grid-4,
+.aksp-grid-3,
+.aksp-grid-2 {
+    display: grid;
+    gap: 18px;
+    margin-top: 34px;
+}
+
+.aksp-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.aksp-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.aksp-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.aksp-card {
+    position: relative;
+    padding: 26px;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    box-shadow: 0 6px 22px rgba(28, 27, 25, 0.06);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.aksp-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 44px rgba(13, 116, 208, 0.14);
+    border-color: var(--aksp-blue-line);
+}
+
+.aksp-icon {
+    width: 91px;
+    height: 91px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 16px;
+    background: var(--aksp-blue-soft);
+    color: var(--aksp-blue);
+    font-size: 30px;
+    font-weight: 700;
+    overflow: hidden;
+}
+
+.aksp-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+}
+
+.aksp-card:hover .aksp-icon {
+    transform: scale(1.06);
+}
+
+.aksp-card:hover .aksp-icon img {
+    transform: scale(1.1) rotate(-4deg);
+}
+
+.aksp-card h3 {
+    margin: 0;
+    color: var(--aksp-text);
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    font-weight: 800;
+}
+
+.aksp-card p {
+    margin: 13px 0 0;
+    color: var(--aksp-muted-soft);
+    font-size: 15.5px;
+    line-height: 1.52;
+}
+
+.aksp-problem {
+    border-left: 4px solid var(--aksp-blue);
+}
+
+.aksp-problem h3 {
+    color: var(--aksp-blue-dark);
+    font-size: 18px;
+}
+
+.aksp-problem.aksp-problem-good {
+    border-left-color: var(--aksp-amber);
+}
+
+.aksp-problem.aksp-problem-good h3 {
+    color: #b06a1f;
+}
+
+/* path / flow */
+
+.aksp-path {
+    margin-top: 34px;
+    padding: 28px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    box-shadow: var(--aksp-shadow);
+}
+
+.aksp-path-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.aksp-path-item {
+    min-height: 118px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--aksp-blue-soft);
+    color: var(--aksp-blue-dark);
+    text-align: center;
+}
+
+.aksp-path-item strong {
+    display: block;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+    opacity: 0.75;
+    margin-bottom: 6px;
+}
+
+.aksp-path-item span {
+    font-size: 14.5px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.aksp-path-item small {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.3;
+    font-weight: 500;
+    color: var(--aksp-muted);
+    opacity: 0.85;
+}
+
+.aksp-arrow {
+    display: flex;
+    align-items: center;
+    color: var(--aksp-blue);
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* lesson / program blocks */
+
+.aksp-program {
+    display: grid;
+    gap: 22px;
+    margin-top: 38px;
+}
+
+.aksp-lesson {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 24px;
+    align-items: stretch;
+    padding: 26px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    box-shadow: 0 6px 22px rgba(28, 27, 25, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aksp-lesson:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 44px rgba(13, 116, 208, 0.14);
+}
+
+.aksp-lesson-side {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px;
+    border-radius: 16px;
+    background: var(--aksp-blue);
+    color: #ffffff;
+}
+
+.aksp-lesson-num {
+    font-size: 56px;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+}
+
+.aksp-lesson-tag {
+    display: inline-flex;
+    align-self: flex-start;
+    margin-top: 14px;
+    padding: 9px 13px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 12px;
+    line-height: 1.1;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.aksp-lesson h3 {
+    margin: 0;
+    font-size: clamp(21px, 2.1vw, 26px);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    font-weight: 800;
+    color: var(--aksp-text);
+}
+
+.aksp-lesson ul {
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+
+.aksp-lesson li {
+    position: relative;
+    padding-left: 28px;
+    color: var(--aksp-muted);
+    font-size: 15.5px;
+    line-height: 1.45;
+}
+
+.aksp-lesson li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.56em;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--aksp-blue);
+}
+
+.aksp-result {
+    margin-top: 20px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background: var(--aksp-blue-softer);
+    color: var(--aksp-text);
+    font-size: 14.5px;
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+/* access / price section */
+
+.aksp-access {
+    display: grid;
+    grid-template-columns: minmax(0, 0.86fr) minmax(320px, 1.14fr);
+    gap: 22px;
+    align-items: stretch;
+    margin-top: 34px;
+}
+
+.aksp-access-left {
+    padding: 32px;
+    border-radius: 20px;
+    background: var(--aksp-blue);
+    color: #ffffff;
+}
+
+.aksp-access-left small {
+    display: block;
+    font-size: 14px;
+    line-height: 1.1;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    opacity: 0.9;
+}
+
+.aksp-access-left .aksp-price-box {
+    margin-top: 12px;
+}
+
+.aksp-access-left .aksp-price-new {
+    color: #ffffff;
+}
+
+.aksp-access-left .aksp-price-old {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.aksp-access-left p {
+    margin: 18px 0 0;
+    max-width: 380px;
+    font-size: 16px;
+    line-height: 1.45;
+    font-weight: 500;
+    opacity: 0.96;
+}
+
+.aksp-access-left .aksp-timer-card {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.aksp-access-right {
+    padding: 32px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    box-shadow: var(--aksp-shadow);
+}
+
+.aksp-access-right h3 {
+    margin: 0;
+    font-size: 26px;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    font-weight: 800;
+    color: var(--aksp-text);
+}
+
+.aksp-honest {
+    margin-top: 18px;
+    padding: 16px 20px;
+    border-radius: 12px;
+    background: var(--aksp-blue-softer);
+    border: 1px solid var(--aksp-line);
+    color: var(--aksp-muted);
+    font-size: 14.5px;
+    line-height: 1.45;
+}
+
+/* faq */
+
+.aksp-faq {
+    margin-top: 34px;
+    display: grid;
+    gap: 12px;
+}
+
+.aksp-faq details {
+    overflow: hidden;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid var(--aksp-line);
+    box-shadow: 0 6px 22px rgba(28, 27, 25, 0.05);
+}
+
+.aksp-faq summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 22px 26px;
+    color: var(--aksp-text);
+    font-size: 17px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.aksp-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.aksp-faq summary::after {
+    content: "+";
+    flex: 0 0 auto;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--aksp-blue-soft);
+    color: var(--aksp-blue-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.aksp-faq details[open] summary::after {
+    content: "−";
+    background: var(--aksp-blue);
+    color: #ffffff;
+}
+
+.aksp-faq-answer {
+    padding: 0 26px 24px;
+    color: var(--aksp-muted);
+    font-size: 15.5px;
+    line-height: 1.55;
+    overflow: hidden;
+}
+
+/* final cta */
+
+.aksp-final {
+    padding: 78px 0 94px;
+    background: var(--aksp-blue);
+    color: #ffffff;
+}
+
+.aksp-final-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 34px;
+    align-items: center;
+}
+
+.aksp-final h2 {
+    margin: 0;
+    max-width: 760px;
+    font-size: clamp(28px, 3.8vw, 42px);
+    line-height: 1.16;
+    letter-spacing: -0.015em;
+    font-weight: 900;
+}
+
+.aksp-final p {
+    margin: 18px 0 0;
+    max-width: 650px;
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.aksp-final .aksp-btn {
+    background: #ffffff;
+    color: var(--aksp-blue) !important;
+}
+
+.aksp-final .aksp-btn:hover {
+    background: var(--aksp-blue-softer);
+}
+
+/* footer */
+
+.aksp-footer {
+    padding: 30px 0;
+    background: var(--aksp-cream);
+    color: var(--aksp-muted-soft);
+    font-size: 14px;
+    text-align: center;
+}
+
+/* sticky mobile cta */
+
+.aksp-sticky {
+    display: none;
+}
+
+/* responsive */
+
+@media (max-width: 980px) {
+
+    .aksp-grid-4,
+    .aksp-grid-3,
+    .aksp-grid-2 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .aksp-lesson,
+    .aksp-access,
+    .aksp-final-inner,
+    .aksp-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aksp-lesson-side {
+        min-height: 160px;
+    }
+
+    .aksp-path-row {
+        grid-template-columns: 1fr;
+    }
+
+    .aksp-arrow {
+        justify-content: center;
+        transform: rotate(90deg);
+    }
+
+    .aksp-final-inner .aksp-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .aksp-wrap {
+        width: min(100% - 28px, 1160px);
+    }
+
+    .aksp-section {
+        padding: 58px 0;
+    }
+
+    .aksp-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .aksp-hero::before {
+        background-position: center 12%;
+        opacity: 0.5;
+    }
+
+    .aksp-hero h1 {
+        font-size: 32px;
+        line-height: 1.1;
+    }
+
+    .aksp-hero-sub {
+        font-size: 17px;
+        line-height: 1.45;
+    }
+
+    .aksp-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .aksp-title {
+        font-size: 28px;
+    }
+
+    .aksp-lead {
+        font-size: 16px;
+    }
+
+    .aksp-grid-4,
+    .aksp-grid-3,
+    .aksp-grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .aksp-card,
+    .aksp-path,
+    .aksp-lesson,
+    .aksp-access-left,
+    .aksp-access-right,
+    .aksp-offer-card {
+        border-radius: 16px;
+    }
+
+    .aksp-card {
+        padding: 22px;
+    }
+
+    .aksp-btn {
+        width: 100%;
+        min-height: 58px;
+        padding: 0 20px;
+        font-size: 16px;
+    }
+
+    .aksp-offer-card {
+        padding: 22px;
+    }
+
+    .aksp-timer-card {
+        margin-top: 18px;
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    .aksp-timer-top {
+        font-size: 12px;
+    }
+
+    .aksp-timer {
+        gap: 7px;
+    }
+
+    .aksp-time-box {
+        padding: 10px 5px;
+        border-radius: 8px;
+    }
+
+    .aksp-time-box strong {
+        font-size: 21px;
+    }
+
+    .aksp-time-box small {
+        font-size: 9px;
+    }
+
+    .aksp-lesson {
+        padding: 18px;
+        gap: 18px;
+    }
+
+    .aksp-lesson-side {
+        min-height: 140px;
+        padding: 20px;
+    }
+
+    .aksp-lesson-num {
+        font-size: 46px;
+    }
+
+    .aksp-access-left,
+    .aksp-access-right {
+        padding: 24px;
+    }
+
+    .aksp-final {
+        padding: 62px 0 110px;
+    }
+
+    .aksp-sticky {
+        display: block;
+        position: fixed;
+        z-index: 999;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .aksp-sticky .aksp-btn {
+        box-shadow: 0 16px 34px rgba(28, 27, 25, 0.2);
+    }
+}
+
+.aksp-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.aksp-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aksp-reveal {
+        transition: none;
+        opacity: 1;
+        transform: none;
+    }
+}
